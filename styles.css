@@ -266,22 +266,17 @@ input,select,textarea,input::placeholder,textarea::placeholder{
   background:var(--pale);
   box-shadow:0 8px 22px #15376314;
 }
-.area-map iframe{
+.area-map img{
   display:block;
-  width:100%;
-  height:clamp(330px,48vw,560px);
-  border:0;
+  width:min(100%,600px);
+  height:auto;
+  margin-inline:auto;
 }
-.area-map iframe:focus-visible{outline-offset:-4px}
 .area-map figcaption{
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:space-between;
-  align-items:center;
-  gap:8px 16px;
   padding:10px 14px;
   background:#fff;
-  font-size:.86rem;
+  text-align:center;
+  font-size:.82rem;
 }
 
 .quote-buttons .button,.quick-contact .button{
