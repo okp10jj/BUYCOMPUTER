@@ -117,7 +117,7 @@ input,select,textarea,input::placeholder,textarea::placeholder{
   body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   html{scroll-padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 }
-.quote{text-align:center}
+.quote h2{text-align:left}
 .quote-buttons{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
