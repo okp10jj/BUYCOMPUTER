@@ -158,3 +158,68 @@ input,select,textarea,input::placeholder,textarea::placeholder{
   }
   .hero-layout{min-height:490px;align-items:flex-start;padding-block:38px 245px}
 }
+
+.cards .item-card{
+  --card-color:#1659d7;
+  --card-tint:#ecf4ff;
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  border-radius:20px;
+  border-color:color-mix(in srgb,var(--card-color) 24%,white);
+  background:radial-gradient(ellipse at top right,var(--card-tint),white 68%);
+  box-shadow:0 8px 22px #15376314,inset 0 1px 0 #fff;
+}
+.cards .laptop-card{--card-color:#653bc9;--card-tint:#f2ebff}
+.cards .parts-card{--card-color:#087571;--card-tint:#e4faf5}
+.item-card::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background:linear-gradient(115deg,transparent 34%,#fff9 50%,transparent 66%);
+  transform:translateX(-105%);
+  animation:card-shine 1.35s ease-out .25s both;
+}
+.laptop-card::after{animation-delay:.5s}
+.parts-card::after{animation-delay:.75s}
+@keyframes card-shine{to{transform:translateX(105%)}}
+@media(hover:hover){
+  .item-card:hover{box-shadow:0 10px 28px color-mix(in srgb,var(--card-color) 21%,transparent)}
+  .item-card:hover::after{animation:card-hover-shine .9s ease-out both}
+}
+@keyframes card-hover-shine{to{transform:translateX(105%)}}
+.item-icon{
+  position:relative;
+  display:grid;
+  place-items:center;
+  width:62px;
+  height:62px;
+  margin-bottom:13px;
+  border:1px solid #fff;
+  border-radius:16px;
+  color:var(--card-color);
+  background:linear-gradient(145deg,#fff,var(--card-tint) 60%,color-mix(in srgb,var(--card-color) 24%,white));
+  box-shadow:0 4px 9px #18375b16,inset 0 1px 0 #fff;
+}
+.item-icon i{position:relative;display:block}
+.item-icon i::before,.item-icon i::after{content:"";position:absolute}
+.desktop-icon i,.laptop-icon i{
+  width:31px;height:21px;border:2px solid currentColor;border-radius:4px;transform:translateY(-3px)
+}
+.desktop-icon i::before{width:2px;height:6px;background:currentColor;left:calc(50% - 1px);top:100%}
+.desktop-icon i::after{width:14px;height:2px;background:currentColor;left:calc(50% - 7px);top:calc(100% + 5px)}
+.laptop-icon i::after{
+  width:37px;height:4px;background:currentColor;left:calc(50% - 18.5px);top:calc(100% + 2px);border-radius:0 0 4px 4px
+}
+.chip-icon i{width:24px;height:24px;border:2px solid currentColor;border-radius:4px}
+.chip-icon i::before{inset:5px;border:1px solid currentColor;border-radius:2px}
+.chip-icon i::after{
+  width:2px;height:4px;top:-6px;left:9px;background:currentColor;
+  box-shadow:-6px 0,6px 0,-6px 28px,0 28px,6px 28px,-15px 8px,-15px 14px,-15px 20px,15px 8px,15px 14px,15px 20px
+}
+.item-card h3{font-size:1.24rem}
+@media(prefers-reduced-motion:reduce){
+  .item-card::after,.item-card:hover::after{animation:none}
+}
