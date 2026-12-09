@@ -49,15 +49,26 @@
       <section class="wrap section" id="process">
         <h2>출장 매입 절차</h2>
         <ol class="steps">
-          <li><h3>제품 정보 전달</h3><p>품목, 모델명, 사양, 수량과 상태를 정리합니다. 필요하면 제품 사진을 준비합니다.</p></li>
-          <li><h3>견적과 거래 조건 확인</h3><p>매입 가능 여부와 예상 금액을 확인하고 방문 일정을 협의합니다.</p></li>
-          <li><h3>제품 확인 후 거래</h3><p>방문 시 제품 상태를 확인한 뒤 최종 금액과 지급 방법·시점을 합의합니다.</p></li>
+          <li class="item-card"><h3>제품 정보 전달</h3><p>품목, 모델명, 수량과 작동 상태를 알려주세요. 필요하면 제품 사진을 준비해 주세요.</p></li>
+          <li class="item-card laptop-card"><h3>견적과 방문 일정 확인</h3><p>매입 가능 여부와 예상 금액을 확인하고 방문 일정을 잡습니다.</p></li>
+          <li class="item-card parts-card"><h3>방문 후 거래</h3><p>방문 현장에서 제품 상태를 확인한 뒤 최종 금액과 지급 방법·시점을 합의합니다.</p></li>
         </ol>
       </section>
     </div>
     <section class="wrap section" id="area">
       <h2>대전 지역 안내</h2>
-      <p>동구·중구·서구·유성구·대덕구 중 제품이 있는 구나 동을 문의에 적어 주세요. 출장 가능 지역과 방문 일정은 전화나 카카오톡으로 확인해 주세요.</p>
+      <p>동구·중구·서구·유성구·대덕구 중 제품이 있는 구나 동을 알려주세요. 출장 가능 지역과 방문 일정은 전화나 카카오톡으로 확인해 주세요.</p>
+      <figure class="area-map">
+        <iframe
+          title="대전광역시 지역 지도"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=127.225%2C36.16%2C127.585%2C36.515&amp;layer=mapnik"
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <figcaption>
+          <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap 기여자</a>
+          <a class="button small outline" href="https://www.openstreetmap.org/#map=11/36.34/127.405" target="_blank" rel="noopener">대전 지도 크게 보기 <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
     </section>
     <div class="band">
       <section class="wrap section quote" id="quote">
@@ -70,11 +81,27 @@
     </div>
     <section class="wrap section data" id="privacy">
       <h2>개인정보 및 데이터 삭제 안내</h2>
-      <details open><summary>견적 문의와 개인정보</summary><p>전화나 카카오톡으로 문의할 때는 견적에 필요한 제품 정보만 전달해 주세요. 제품 사진에 계정 정보나 개인 문서가 노출되지 않도록 확인해 주세요.</p></details>
-      <details><summary>판매 전 저장장치 확인</summary><p>필요한 파일을 백업하고 계정에서 로그아웃한 뒤, 기기 제조사가 안내하는 초기화 또는 저장장치 삭제 절차를 확인하세요. 민감한 데이터가 있거나 삭제를 확인하기 어렵다면 SSD·HDD를 분리해 보관하고, 저장장치 없이 거래할 수 있는지 먼저 문의해 주세요.</p></details>
+      <div class="privacy-grid">
+        <article class="privacy-card">
+          <h3>견적 문의 전</h3>
+          <ul>
+            <li><strong>제품 정보만 보내세요.</strong> 모델명, 수량, 작동 상태와 제품이 있는 구나 동을 알려주세요.</li>
+            <li><strong>사진을 한 번 확인하세요.</strong> 화면에 계정, 개인 파일, 비밀번호가 보이면 가린 뒤 보내세요.</li>
+          </ul>
+        </article>
+        <article class="privacy-card">
+          <h3>컴퓨터를 넘기기 전</h3>
+          <ol>
+            <li><strong>백업하세요.</strong> 사진이나 문서 등 필요한 파일을 따로 저장하세요.</li>
+            <li><strong>계정에서 로그아웃하세요.</strong> 필요한 경우 기기 연결도 해제하세요.</li>
+            <li><strong>저장장치의 데이터를 삭제하세요.</strong> 기기 제조사의 초기화 또는 데이터 삭제 안내를 따르세요.</li>
+          </ol>
+          <p class="privacy-note">삭제가 되었는지 확실하지 않다면, SSD·HDD를 분리해 보관하고 저장장치 없이 거래할 수 있는지 문의해 주세요.</p>
+        </article>
+      </div>
     </section>
   </main>
-  <footer><div class="wrap bar"><span>BUY컴퓨터</span><a href="#privacy">개인정보 및 데이터 삭제 안내</a></div></footer>
+  <footer><div class="wrap bar"><a class="brand" href="#main"><span class="brand-icon" aria-hidden="true">↗</span>BUY컴퓨터</a><a href="#privacy">개인정보 및 데이터 삭제 안내</a></div></footer>
   <aside class="quick-contact" aria-label="빠른 문의">
     <a class="button quick-phone" href="tel:01067064733">전화 문의</a>
     <a class="button quick-kakao" href="https://open.kakao.com/o/sfuH9J0i">카카오톡 문의</a>
