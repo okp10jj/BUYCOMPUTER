@@ -34,9 +34,13 @@ form.addEventListener("submit", (event) => {
     ...details.filter(([, value]) => value).map(([label, value]) => label + ": " + value),
     "매입 가능 여부와 예상 견적, 방문 가능한 일정을 알려주세요."
   ].join("\n");
+  const subject = encodeURIComponent("[BUY컴퓨터] 출장 매입 견적 문의");
+  const body = encodeURIComponent(message.value.replace(/\n/g, "\r\n"));
+  const email = document.getElementById("quote-email").href;
+  document.getElementById("email-quote").href = email + "?subject=" + subject + "&body=" + body;
   result.hidden = false;
   message.focus();
-  status.textContent = "문의 문구가 만들어졌습니다.";
+  status.textContent = "문의 문구를 만들었습니다. 메일 앱에서 내용을 확인한 뒤 보내 주세요.";
 });
 
 document.getElementById("copy").addEventListener("click", async () => {
@@ -49,4 +53,3 @@ document.getElementById("copy").addEventListener("click", async () => {
     status.textContent = "선택한 문구를 복사해 주세요.";
   }
 });
-
