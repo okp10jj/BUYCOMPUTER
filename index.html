@@ -36,7 +36,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .buy-faq details { border: 1px solid #aeb9c6; border-radius: .65rem; margin-block: .6rem; }
     .buy-faq summary { cursor: pointer; padding: .8rem 1rem; font-weight: 650; }
     .buy-faq details p { margin: 0; padding: 0 1rem .9rem; }
-    .area-map.buy-compact-map { width: min(100%, 20rem); margin: 1rem 0 0; }
+    .area-map.buy-compact-map { width: min(100%, 20rem); margin: 1rem auto 0; }
     .buy-compact-map img { display: block; width: 100%; height: auto; }
     @media (max-width: 48rem) {
       .area-map.buy-compact-map { width: min(100%, 14rem); }
@@ -85,71 +85,75 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <p class="note">고장품이나 작동 여부가 불분명한 제품은 증상을 적어 매입 가능 여부를 먼저 확인해 주세요.</p>
       <hr style="margin: 2rem 0; border: 0; border-top: 1px solid #aeb9c6;">
-      <h2>매입 전 자주 묻는 질문</h2>
-      <div class="buy-faq">
-        <details>
-          <summary>충전기가 없는 노트북도 매입하나요?</summary>
-          <p>제조사와 모델명, 충전기 유무, 전원이 켜지는지 알려주세요. 제품 상태를 확인한 뒤 매입 가능 여부를 안내해 드립니다.</p>
-        </details>
-        <details>
-          <summary>그래픽카드만 따로 팔 수 있나요?</summary>
-          <p>그래픽카드 단품도 견적 문의를 받습니다. 정확한 모델명과 수량, 작동 여부를 알려주세요.</p>
-        </details>
-        <details>
-          <summary>사무실 컴퓨터 여러 대도 출장 매입하나요?</summary>
-          <p>본체 수량, 주요 사양, 작동 상태와 사무실이 있는 구·동을 알려주세요. 제품 정보와 위치를 확인한 뒤 출장 가능 여부와 일정을 안내해 드립니다.</p>
-        </details>
-      </div>
     </section>
     <div class="band">
-      <section class="wrap section" id="process">
-        <h2>출장 매입 절차</h2>
-        <ol class="steps">
-          <li class="item-card"><h3>제품 정보 전달</h3><p>품목, 모델명, 수량과 작동 상태를 알려주세요. 필요하면 제품 사진을 준비해 주세요.</p></li>
-          <li class="item-card laptop-card"><h3>견적과 방문 일정 확인</h3><p>매입 가능 여부와 예상 금액을 확인하고 방문 일정을 잡습니다.</p></li>
-          <li class="item-card parts-card"><h3>방문 후 거래</h3><p>방문 현장에서 제품 상태를 확인한 뒤 최종 금액과 지급 방법·시점을 합의합니다.</p></li>
-        </ol>
-      </section>
-    </div>
-    <section class="wrap section" id="area">
-      <h2>대전 출장 매입 지역</h2>
-      <p>대전 동구·중구·서구·유성구·대덕구에서 출장 매입 문의를 받습니다. 제품이 있는 구·동과 품목, 수량을 알려주시면 방문 가능 여부와 일정을 확인해 드립니다.</p>
-      <figure class="area-map buy-compact-map">
-        <img draggable="false" src="daejeon-districts.svg" alt="대전광역시 전역 지도. 유성구, 대덕구, 서구, 중구, 동구의 행정경계를 각각 다른 색으로 표시했습니다." width="560" height="540" loading="lazy">
-        <figcaption hidden style="display:none">지도 데이터 <a href="https://github.com/statgarten/maps">통계청 SGIS 기반 StatGarten 행정경계(2020)</a></figcaption>
-      </figure>
-    </section>
-    <div class="band">
-      <section class="wrap section quote" id="quote">
-        <h2>견적 문의</h2>
-        <p>제품 모델명, 수량, 작동 상태와 제품이 있는 구·동을 알려주세요. 예를 들어 “대전 유성구 봉명동, 노트북 1대, 전원 켜짐, 충전기 없음”처럼 보내주시면 됩니다.</p>
-        <div class="quote-buttons">
-          <a class="button" href="tel:01067064733" data-contact-event="phone_click">전화 문의</a>
-          <a class="button kakao-button" href="https://open.kakao.com/o/sfuH9J0i" data-contact-event="kakao_click">카카오톡 문의</a>
+      <section class="wrap section" id="faq">
+        <h2>매입 전 자주 묻는 질문</h2>
+        <div class="buy-faq">
+          <details>
+            <summary>충전기가 없는 노트북도 매입하나요?</summary>
+            <p>제조사와 모델명, 충전기 유무, 전원이 켜지는지 알려주세요. 제품 상태를 확인한 뒤 매입 가능 여부를 안내해 드립니다.</p>
+          </details>
+          <details>
+            <summary>그래픽카드만 따로 팔 수 있나요?</summary>
+            <p>그래픽카드 단품도 견적 문의를 받습니다. 정확한 모델명과 수량, 작동 여부를 알려주세요.</p>
+          </details>
+          <details>
+            <summary>사무실 컴퓨터 여러 대도 출장 매입하나요?</summary>
+            <p>본체 수량, 주요 사양, 작동 상태와 사무실이 있는 구·동을 알려주세요. 제품 정보와 위치를 확인한 뒤 출장 가능 여부와 일정을 안내해 드립니다.</p>
+          </details>
         </div>
       </section>
     </div>
-    <section class="wrap section data" id="privacy">
-      <h2>개인정보 및 데이터 삭제 안내</h2>
-      <div class="privacy-grid">
-        <article class="privacy-card">
-          <h3>견적 문의 전</h3>
-          <ul>
-            <li><strong>제품 정보만 보내세요.</strong> 모델명, 수량, 작동 상태와 제품이 있는 구나 동을 알려주세요.</li>
-            <li><strong>사진을 한 번 확인하세요.</strong> 화면에 계정, 개인 파일, 비밀번호가 보이면 가린 뒤 보내세요.</li>
-          </ul>
-        </article>
-        <article class="privacy-card">
-          <h3>컴퓨터를 넘기기 전</h3>
-          <ol>
-            <li><strong>백업하세요.</strong> 사진이나 문서 등 필요한 파일을 따로 저장하세요.</li>
-            <li><strong>계정에서 로그아웃하세요.</strong> 필요한 경우 기기 연결도 해제하세요.</li>
-            <li><strong>저장장치의 데이터를 삭제하세요.</strong> 기기 제조사의 초기화 또는 데이터 삭제 안내를 따르세요.</li>
-          </ol>
-          <p class="privacy-note">삭제가 되었는지 확실하지 않다면, SSD·HDD를 분리해 보관하고 저장장치 없이 거래할 수 있는지 문의해 주세요.</p>
-        </article>
+    <section class="wrap section" id="process">
+      <h2>출장 매입 절차</h2>
+      <ol class="steps">
+        <li class="item-card"><h3>제품 정보 전달</h3><p>품목, 모델명, 수량과 작동 상태를 알려주세요. 필요하면 제품 사진을 준비해 주세요.</p></li>
+        <li class="item-card laptop-card"><h3>견적과 방문 일정 확인</h3><p>매입 가능 여부와 예상 금액을 확인하고 방문 일정을 잡습니다.</p></li>
+        <li class="item-card parts-card"><h3>방문 후 거래</h3><p>방문 현장에서 제품 상태를 확인한 뒤 최종 금액과 지급 방법·시점을 합의합니다.</p></li>
+      </ol>
+    </section>
+    <div class="band">
+      <section class="wrap section" id="area">
+        <h2>대전 출장 매입 지역</h2>
+        <p>대전 동구·중구·서구·유성구·대덕구에서 출장 매입 문의를 받습니다. 제품이 있는 구·동과 품목, 수량을 알려주시면 방문 가능 여부와 일정을 확인해 드립니다.</p>
+        <figure class="area-map buy-compact-map">
+          <img draggable="false" src="daejeon-districts.svg" alt="대전광역시 전역 지도. 유성구, 대덕구, 서구, 중구, 동구의 행정경계를 각각 다른 색으로 표시했습니다." width="560" height="540" loading="lazy">
+          <figcaption hidden style="display:none">지도 데이터 <a href="https://github.com/statgarten/maps">통계청 SGIS 기반 StatGarten 행정경계(2020)</a></figcaption>
+        </figure>
+      </section>
+    </div>
+    <section class="wrap section quote" id="quote">
+      <h2>견적 문의</h2>
+      <p>제품 모델명, 수량, 작동 상태와 제품이 있는 구·동을 알려주세요. 예를 들어 “대전 유성구 봉명동, 노트북 1대, 전원 켜짐, 충전기 없음”처럼 보내주시면 됩니다.</p>
+      <div class="quote-buttons">
+        <a class="button" href="tel:01067064733" data-contact-event="phone_click">전화 문의</a>
+        <a class="button kakao-button" href="https://open.kakao.com/o/sfuH9J0i" data-contact-event="kakao_click">카카오톡 문의</a>
       </div>
     </section>
+    <div class="band">
+      <section class="wrap section data" id="privacy">
+        <h2>개인정보 및 데이터 삭제 안내</h2>
+        <div class="privacy-grid">
+          <article class="privacy-card">
+            <h3>견적 문의 전</h3>
+            <ul>
+              <li><strong>제품 정보만 보내세요.</strong> 모델명, 수량, 작동 상태와 제품이 있는 구나 동을 알려주세요.</li>
+              <li><strong>사진을 한 번 확인하세요.</strong> 화면에 계정, 개인 파일, 비밀번호가 보이면 가린 뒤 보내세요.</li>
+            </ul>
+          </article>
+          <article class="privacy-card">
+            <h3>컴퓨터를 넘기기 전</h3>
+            <ol>
+              <li><strong>백업하세요.</strong> 사진이나 문서 등 필요한 파일을 따로 저장하세요.</li>
+              <li><strong>계정에서 로그아웃하세요.</strong> 필요한 경우 기기 연결도 해제하세요.</li>
+              <li><strong>저장장치의 데이터를 삭제하세요.</strong> 기기 제조사의 초기화 또는 데이터 삭제 안내를 따르세요.</li>
+            </ol>
+            <p class="privacy-note">삭제가 되었는지 확실하지 않다면, SSD·HDD를 분리해 보관하고 저장장치 없이 거래할 수 있는지 문의해 주세요.</p>
+          </article>
+        </div>
+      </section>
+    </div>
   </main>
   <footer class="buy-brand-region"><div class="wrap bar"><a class="brand" href="#main"><span class="brand-icon" aria-hidden="true">↗</span>BUY컴퓨터</a></div></footer>
   <aside class="quick-contact" aria-label="빠른 문의">
