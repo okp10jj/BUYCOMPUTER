@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="ko">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PMVHV649');</script>
+<!-- End Google Tag Manager -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BUY컴퓨터 | 대전 중고컴퓨터·노트북·PC 부품 출장 매입</title>
@@ -15,6 +22,10 @@
   <meta name="google-site-verification" content="pW92Hlww8a413UHATbxWO6VAC8DYDAfb8F7--W8_Ltk" />
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PMVHV649"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
   <a class="skip" href="#main">본문 바로가기</a>
   <header class="header">
     <div class="wrap bar">
@@ -68,8 +79,8 @@
       <section class="wrap section quote" id="quote">
         <h2>견적 문의</h2>
         <div class="quote-buttons">
-          <a class="button" href="tel:01067064733">전화 문의</a>
-          <a class="button kakao-button" href="https://open.kakao.com/o/sfuH9J0i">카카오톡 문의</a>
+          <a class="button" href="tel:01067064733" data-contact-event="phone_click">전화 문의</a>
+          <a class="button kakao-button" href="https://open.kakao.com/o/sfuH9J0i" data-contact-event="kakao_click">카카오톡 문의</a>
         </div>
       </section>
     </div>
@@ -97,8 +108,16 @@
   </main>
   <footer><div class="wrap bar"><a class="brand" href="#main"><span class="brand-icon" aria-hidden="true">↗</span>BUY컴퓨터</a></div></footer>
   <aside class="quick-contact" aria-label="빠른 문의">
-    <a class="button quick-phone" href="tel:01067064733">전화 문의</a>
-    <a class="button quick-kakao" href="https://open.kakao.com/o/sfuH9J0i">카카오톡 문의</a>
+    <a class="button quick-phone" href="tel:01067064733" data-contact-event="phone_click">전화 문의</a>
+    <a class="button quick-kakao" href="https://open.kakao.com/o/sfuH9J0i" data-contact-event="kakao_click">카카오톡 문의</a>
   </aside>
+  <script>
+    document.addEventListener('click', function (click) {
+      const link = click.target.closest('a[data-contact-event]');
+      if (link) {
+        window.dataLayer.push({ event: link.dataset.contactEvent });
+      }
+    }, true);
+  </script>
 </body>
 </html>
