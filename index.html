@@ -32,9 +32,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </style>
   <style>
     .hero .hero-layout { grid-template-columns: minmax(0, 1fr); }
-    .hero .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
-    .hero .actions .hero-phone { background: transparent; color: inherit; border: 1px solid currentColor; }
-    .hero .actions .hero-items-link { flex-basis: 100%; width: fit-content; color: inherit; text-decoration: underline; text-underline-offset: .2em; }
     .buy-faq { margin-block: 1rem 0; }
     .buy-faq details { border: 1px solid #aeb9c6; border-radius: .65rem; margin-block: .6rem; }
     .buy-faq summary { cursor: pointer; padding: .8rem 1rem; font-weight: 650; }
@@ -51,6 +48,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     #items .buy-item-photo--laptop img { left: -100%; }
     #items .buy-item-photo--parts img { top: -100%; }
   </style>
+  <style>
+    .buy-brand-header .bar { display: flex; align-items: center; justify-content: center; padding-block: .85rem; }
+    .buy-brand-header .brand { display: inline-flex; align-items: center; justify-content: center; gap: .45em; font-size: clamp(1.65rem, 5vw, 2.4rem); line-height: 1.15; text-align: center; }
+    .buy-brand-header .brand-icon { display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; font-size: .85em; flex: 0 0 auto; }
+  </style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -58,13 +60,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
   <a class="skip" href="#main">본문 바로가기</a>
-  <header class="header">
+  <header class="header buy-brand-header">
     <div class="wrap bar">
       <a class="brand" href="#main"><span class="brand-icon" aria-hidden="true">↗</span>BUY컴퓨터</a>
-      <nav aria-label="주 메뉴">
-        <a href="#items">매입 품목</a><a href="#process">매입 절차</a><a href="#area">대전 지역</a>
-      </nav>
-      <a class="button small" href="#quote">견적 문의</a>
     </div>
   </header>
   <main id="main">
@@ -74,7 +72,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p class="eyebrow">대전 지역 출장 매입</p>
           <h1>대전 중고컴퓨터 매입</h1>
           <p class="hero-copy">데스크톱부터 노트북, 그래픽카드까지.<br>모델명과 상태를 확인하고 출장 매입 견적을 문의해 보세요.</p>
-          <div class="actions"><a class="button kakao-button" href="https://open.kakao.com/o/sfuH9J0i" data-contact-event="kakao_click">카카오톡으로 견적 받기</a><a class="button outline hero-phone" href="tel:01067064733" data-contact-event="phone_click">전화 문의</a><a class="hero-items-link" href="#items">품목 보기</a></div>
         </div>
       </div>
     </section>
@@ -118,7 +115,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>대전 동구·중구·서구·유성구·대덕구에서 출장 매입 문의를 받습니다. 제품이 있는 구·동과 품목, 수량을 알려주시면 방문 가능 여부와 일정을 확인해 드립니다.</p>
       <figure class="area-map buy-compact-map">
         <img draggable="false" src="daejeon-districts.svg" alt="대전광역시 전역 지도. 유성구, 대덕구, 서구, 중구, 동구의 행정경계를 각각 다른 색으로 표시했습니다." width="560" height="540" loading="lazy">
-        <figcaption>지도 데이터 <a href="https://github.com/statgarten/maps">통계청 SGIS 기반 StatGarten 행정경계(2020)</a></figcaption>
+        <figcaption hidden style="display:none">지도 데이터 <a href="https://github.com/statgarten/maps">통계청 SGIS 기반 StatGarten 행정경계(2020)</a></figcaption>
       </figure>
     </section>
     <div class="band">
