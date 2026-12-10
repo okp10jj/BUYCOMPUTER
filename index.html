@@ -49,9 +49,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     #items .buy-item-photo--parts img { top: -100%; }
   </style>
   <style>
-    .buy-brand-header .bar { display: flex; align-items: center; justify-content: center; padding-block: .85rem; }
-    .buy-brand-header .brand { display: inline-flex; align-items: center; justify-content: center; gap: .45em; font-size: clamp(1.65rem, 5vw, 2.4rem); line-height: 1.15; text-align: center; }
-    .buy-brand-header .brand-icon { display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; font-size: .85em; flex: 0 0 auto; }
+    .buy-brand-region .bar { display: flex; align-items: center; justify-content: center; padding-block: .85rem; }
+    .buy-brand-region .brand { display: inline-flex; align-items: center; justify-content: center; gap: .45em; font-size: clamp(1.65rem, 5vw, 2.4rem); line-height: 1.15; text-align: center; }
+    .buy-brand-region .brand-icon { display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; font-size: .85em; flex: 0 0 auto; }
   </style>
 </head>
 <body>
@@ -60,7 +60,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
   <a class="skip" href="#main">본문 바로가기</a>
-  <header class="header buy-brand-header">
+  <header class="header buy-brand-region">
     <div class="wrap bar">
       <a class="brand" href="#main"><span class="brand-icon" aria-hidden="true">↗</span>BUY컴퓨터</a>
     </div>
@@ -84,6 +84,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <article class="item-card parts-card"><figure class="buy-item-photo buy-item-photo--parts"><img src="buypc-items.jpg" alt="그래픽카드, 프로세서와 메모리" width="1024" height="1024" loading="lazy" decoding="async" draggable="false"></figure><h3>PC 부품</h3><p>그래픽카드, CPU, 메모리, 메인보드, SSD·HDD 등</p><p class="detail">정확한 모델명, 수량, 작동 여부를 알려주세요.</p></article>
       </div>
       <p class="note">고장품이나 작동 여부가 불분명한 제품은 증상을 적어 매입 가능 여부를 먼저 확인해 주세요.</p>
+      <hr style="margin: 2rem 0; border: 0; border-top: 1px solid #aeb9c6;">
       <h2>매입 전 자주 묻는 질문</h2>
       <div class="buy-faq">
         <details>
@@ -150,7 +151,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </section>
   </main>
-  <footer><div class="wrap bar"><a class="brand" href="#main"><span class="brand-icon" aria-hidden="true">↗</span>BUY컴퓨터</a></div></footer>
+  <footer class="buy-brand-region"><div class="wrap bar"><a class="brand" href="#main"><span class="brand-icon" aria-hidden="true">↗</span>BUY컴퓨터</a></div></footer>
   <aside class="quick-contact" aria-label="빠른 문의">
     <a class="button quick-phone" href="tel:01067064733" data-contact-event="phone_click">전화 문의</a>
     <a class="button quick-kakao" href="https://open.kakao.com/o/sfuH9J0i" data-contact-event="kakao_click">카카오톡 문의</a>
