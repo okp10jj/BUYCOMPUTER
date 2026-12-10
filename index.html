@@ -53,6 +53,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .buy-brand-region .brand { display: inline-flex; align-items: center; justify-content: center; gap: .45em; font-size: clamp(1.65rem, 5vw, 2.4rem); line-height: 1.15; text-align: center; }
     .buy-brand-region .brand-icon { display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; font-size: .85em; flex: 0 0 auto; }
   </style>
+  <style>
+    .buy-quote-form { max-width: 42rem; margin: 1.25rem auto; text-align: left; }
+    .buy-quote-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin-bottom: 1rem; }
+    .buy-quote-form label { font-weight: 650; }
+    .buy-quote-form :is(input, select, textarea) { display: block; box-sizing: border-box; width: 100%; margin-top: .3rem; padding: .55rem .65rem; border: 1px solid #aeb9c6; border-radius: .45rem; font: inherit; color: #182636; background: #fff; }
+    .buy-quote-form textarea { resize: vertical; user-select: text; }
+    .buy-quote-form .buy-quote-wide { grid-column: 1 / -1; }
+    .buy-quote-form [role="status"]:empty { display: none; }
+    #buy-quote-preview:not([hidden]) { display: block; margin-top: .75rem; }
+    @media (max-width: 34rem) { .buy-quote-fields { grid-template-columns: minmax(0, 1fr); } }
+  </style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -124,7 +135,36 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <section class="wrap section quote" id="quote">
       <h2>견적 문의</h2>
-      <p>제품 모델명, 수량, 작동 상태와 제품이 있는 구·동을 알려주세요. 예를 들어 “대전 유성구 봉명동, 노트북 1대, 전원 켜짐, 충전기 없음”처럼 보내주시면 됩니다.</p>
+      <form id="buy-quote-form" class="buy-quote-form">
+        <p>제품 정보를 입력하고 복사한 뒤 카카오톡 문의창에 붙여넣으세요.</p>
+        <div class="buy-quote-fields">
+          <label>품목
+            <select id="buy-quote-item" required>
+              <option value="">선택하세요</option>
+              <option>데스크톱</option>
+              <option>노트북</option>
+              <option>PC 부품</option>
+              <option>기타·여러 품목</option>
+            </select>
+          </label>
+          <label>모델명 또는 주요 사양 <input id="buy-quote-model" type="text" maxlength="120" placeholder="예: 삼성 갤럭시북 NT950" required></label>
+          <label>수량 <input id="buy-quote-count" type="number" min="1" step="1" value="1" required></label>
+          <label>제품 상태
+            <select id="buy-quote-condition" required>
+              <option value="">선택하세요</option>
+              <option>정상 작동</option>
+              <option>일부 이상 있음</option>
+              <option>작동하지 않음</option>
+              <option>확인하지 못함</option>
+            </select>
+          </label>
+          <label>제품이 있는 구·동 <input id="buy-quote-area" type="text" maxlength="80" placeholder="예: 대전 유성구 봉명동" required></label>
+          <label class="buy-quote-wide">추가 설명 (선택) <textarea id="buy-quote-extra" rows="2" maxlength="500" placeholder="예: 충전기 없음"></textarea></label>
+        </div>
+        <button class="button" id="buy-quote-copy" type="button">견적 문의 내용 복사</button>
+        <p id="buy-quote-status" role="status"></p>
+        <label id="buy-quote-preview" hidden>복사할 문의 내용 <textarea id="buy-quote-message" rows="7" readonly></textarea></label>
+      </form>
       <div class="quote-buttons">
         <a class="button" href="tel:01067064733" data-contact-event="phone_click">전화 문의</a>
         <a class="button kakao-button" href="https://open.kakao.com/o/sfuH9J0i" data-contact-event="kakao_click">카카오톡 문의</a>
@@ -166,6 +206,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         window.dataLayer.push({ event: link.dataset.contactEvent });
       }
     }, true);
+  </script>
+  <script>
+    (() => {
+      const get = (field) => document.getElementById('buy-quote-' + field);
+      const form = get('form');
+      const preview = get('preview');
+      const message = get('message');
+      const status = get('status');
+      form.addEventListener('submit', (event) => event.preventDefault());
+      form.addEventListener('input', () => {
+        preview.hidden = true;
+        status.textContent = '';
+      });
+      get('copy').addEventListener('click', async () => {
+        for (const field of ['model', 'area']) {
+          get(field).value = get(field).value.trim();
+        }
+        if (!form.reportValidity()) return;
+        const value = (field) => get(field).value.trim();
+        const lines = [
+          '안녕하세요. 중고 제품 출장 매입 견적을 문의합니다.',
+          '품목: ' + value('item'),
+          '모델명 또는 사양: ' + value('model'),
+          '수량: ' + value('count') + '개',
+          '제품 상태: ' + value('condition'),
+          '지역: ' + value('area')
+        ];
+        if (value('extra')) lines.push('추가 설명: ' + value('extra'));
+        message.value = lines.join('\n');
+        preview.hidden = false;
+        try {
+          await navigator.clipboard.writeText(message.value);
+          status.textContent = '복사했습니다. 카카오톡 문의창에 붙여넣으세요.';
+        } catch {
+          message.focus();
+          message.select();
+          status.textContent = '자동 복사가 지원되지 않습니다. 아래 선택된 내용을 직접 복사하세요.';
+        }
+      });
+    })();
   </script>
 </body>
 </html>
