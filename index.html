@@ -20,6 +20,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <meta name="naver-site-verification" content="385ec9c4402e9191495fd472e2dd59822a2fe05f" />
   <meta name="google-site-verification" content="pW92Hlww8a413UHATbxWO6VAC8DYDAfb8F7--W8_Ltk" />
+  <style>
+    #main {
+      -webkit-user-select: none;
+      user-select: none;
+    }
+    #main :is(a, button, input, textarea, [contenteditable]) {
+      -webkit-user-select: auto;
+      user-select: auto;
+    }
+  </style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -71,7 +81,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2>대전 지역 안내</h2>
       <p>동구·중구·서구·유성구·대덕구 중 제품이 있는 구나 동을 알려주세요. 출장 가능 지역과 방문 일정은 전화나 카카오톡으로 확인해 주세요.</p>
       <figure class="area-map">
-        <img src="daejeon-districts.svg" alt="대전광역시 전역 지도. 유성구, 대덕구, 서구, 중구, 동구의 행정경계를 각각 다른 색으로 표시했습니다." width="560" height="540" loading="lazy">
+        <img draggable="false" src="daejeon-districts.svg" alt="대전광역시 전역 지도. 유성구, 대덕구, 서구, 중구, 동구의 행정경계를 각각 다른 색으로 표시했습니다." width="560" height="540" loading="lazy">
         <figcaption>지도 데이터 <a href="https://github.com/statgarten/maps">통계청 SGIS 기반 StatGarten 행정경계(2020)</a></figcaption>
       </figure>
     </section>
