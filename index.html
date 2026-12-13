@@ -10,11 +10,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BUY컴퓨터 | 대전 중고컴퓨터·노트북·PC 부품 출장 매입</title>
-  <meta name="description" content="BUY컴퓨터는 대전 지역 중고 데스크톱, 노트북, PC 부품의 출장 매입 문의를 받습니다. 견적 준비 정보와 출장 매입 절차를 확인하세요.">
+  <title>LONGPC | 대전 중고컴퓨터·노트북·PC 부품 출장 매입</title>
+  <meta name="description" content="LONGPC에서 대전 지역 중고 데스크톱, 노트북, PC 부품의 출장 매입 견적을 문의해 보세요. 견적 준비 정보와 출장 매입 절차를 확인하세요.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
-  <meta property="og:title" content="BUY컴퓨터 | 대전 중고컴퓨터 출장 매입">
+  <meta property="og:title" content="LONGPC | 대전 중고컴퓨터 출장 매입">
   <meta property="og:description" content="매입 문의 품목과 절차를 확인하고 홈페이지에서 출장 견적을 신청하세요.">
   <link rel="stylesheet" href="styles.css">
 
@@ -51,7 +51,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <style>
     .buy-brand-region .bar { display: flex; align-items: center; justify-content: center; padding-block: .85rem; }
     .buy-brand-region .brand { display: inline-flex; align-items: center; justify-content: center; gap: .45em; font-size: clamp(1.65rem, 5vw, 2.4rem); line-height: 1.15; text-align: center; }
-    .buy-brand-region .brand-icon { display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; font-size: .85em; flex: 0 0 auto; }
+    .buy-brand-region .longpc-logo { display: block; width: clamp(10rem, 35vw, 14rem); max-width: 100%; height: auto; }
   </style>
   <style>
     .buy-quote-form { max-width: 42rem; margin: 1.25rem auto; text-align: left; }
@@ -73,7 +73,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a class="skip" href="#main">본문 바로가기</a>
   <header class="header buy-brand-region">
     <div class="wrap bar">
-      <a class="brand" href="#main"><span class="brand-icon" aria-hidden="true">↗</span>BUY컴퓨터</a>
+      <a class="brand" href="#main"><img class="longpc-logo" src="https://www.longpc.co.kr/longpc-logo-header.png" alt="LONGPC" draggable="false"><span class="longpc-logo-fallback" hidden>LONGPC</span></a>
     </div>
   </header>
   <main id="main">
@@ -194,7 +194,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </section>
     </div>
   </main>
-  <footer class="buy-brand-region"><div class="wrap bar"><a class="brand" href="#main"><span class="brand-icon" aria-hidden="true">↗</span>BUY컴퓨터</a></div></footer>
+  <footer class="buy-brand-region"><div class="wrap bar"><a class="brand" href="#main"><img class="longpc-logo" src="https://www.longpc.co.kr/longpc-logo-header.png" alt="LONGPC" draggable="false"><span class="longpc-logo-fallback" hidden>LONGPC</span></a></div></footer>
   <aside class="quick-contact" aria-label="빠른 문의">
     <a class="button quick-phone" href="tel:01067064733" data-contact-event="phone_click">전화 문의</a>
     <a class="button quick-kakao" href="https://open.kakao.com/o/sfuH9J0i" data-contact-event="kakao_click">카카오톡 문의</a>
@@ -246,6 +246,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         }
       });
     })();
+  </script>
+  <script>
+    document.querySelectorAll('.longpc-logo').forEach((logo) => {
+      function showFallback() {
+        logo.nextElementSibling.hidden = false;
+        logo.remove();
+      }
+      logo.addEventListener('error', showFallback, { once: true });
+      if (logo.complete && logo.naturalWidth === 0) showFallback();
+    });
   </script>
 </body>
 </html>
