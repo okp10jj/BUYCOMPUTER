@@ -84,6 +84,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     #main .sales-hero :is(h1, .hero-copy) { color: #fff; }
     #main .sales-hero .hero-layout > div { width: 100%; max-width: 42rem; margin-inline: auto; justify-self: center; text-align: center; }
   </style>
+  <style>
+    #main .sales-prep-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; padding: 0; list-style: none; }
+    #main .sales-prep-card { margin: 0; padding: 1.15rem; color: #182c42; background: #fff; border: 1px solid #cbd5e1; border-top: 4px solid #3269ad; border-radius: .75rem; box-shadow: 0 4px 12px #14273e12; }
+    #main .sales-prep-card h3 { margin: 0 0 .4rem; font-size: 1.16rem; line-height: 1.3; color: #173b68; }
+    #main .sales-prep-card p { margin: 0; line-height: 1.65; }
+    @media (max-width: 42rem) { #main .sales-prep-cards { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+  <style>
+    header.buy-brand-region .longpc-menu { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: min(calc(100% - 1.5rem), 35rem); margin: 0 auto .75rem; overflow: hidden; border: 1px solid #cbd5e1; border-radius: .65rem; background: #fff; }
+    header.buy-brand-region .longpc-menu a { display: grid; place-items: center; min-height: 44px; padding: .35rem .2rem; color: #173b68; text-align: center; text-decoration: none; font-size: clamp(.82rem, 3.1vw, 1rem); font-weight: 700; }
+    header.buy-brand-region .longpc-menu a + a { border-left: 1px solid #cbd5e1; }
+    header.buy-brand-region .longpc-menu a:hover { background: #eaf2fc; }
+    header.buy-brand-region .longpc-menu a[aria-current="page"] { background: #173b68; color: #fff; }
+    header.buy-brand-region .longpc-menu a:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+  </style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -95,6 +110,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="wrap bar">
       <a class="brand" href="index.html"><img class="longpc-logo" src="https://www.longpc.co.kr/longpc-logo-header.png" alt="LONGPC" draggable="false"><span class="longpc-logo-fallback" hidden>LONGPC</span></a>
     </div>
+    <nav class="longpc-menu" aria-label="주 메뉴">
+      <a href="index.html">홈</a>
+      <a href="repair.html">출장수리</a>
+      <a href="sales.html" aria-current="page">출장판매</a>
+      <a href="purchase.html">출장매입</a>
+    </nav>
   </header>
   <main id="main">
     <section class="hero sales-hero">
@@ -106,12 +127,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="band">
       <section class="wrap section">
         <h2>문의 전에 준비할 정보</h2>
-        <ul>
-          <li>찾는 품목과 사용할 용도</li>
-          <li>희망 사양, 수량과 예산</li>
-          <li>방문을 원할 경우 희망 구·동</li>
+        <ul class="sales-prep-cards" role="list">
+          <li class="sales-prep-card"><h3>품목과 용도</h3><p>찾는 품목과 사용할 용도</p></li>
+          <li class="sales-prep-card"><h3>사양·수량·예산</h3><p>희망 사양, 수량과 예산</p></li>
+          <li class="sales-prep-card"><h3>희망 방문 지역</h3><p>방문을 원할 경우 희망 구·동</p></li>
         </ul>
-        <nav aria-label="다른 서비스"><a href="index.html">홈</a> · <a href="repair.html">출장수리</a> · <a href="purchase.html">출장매입</a></nav>
       </section>
     </div>
     <section class="wrap section quote" id="quote">
