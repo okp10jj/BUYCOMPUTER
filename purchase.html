@@ -107,51 +107,80 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <p class="note">고장품이나 작동 여부가 불분명한 제품은 증상을 적어 매입 가능 여부를 먼저 확인해 주세요.</p>
     </section>
-    <section class="wrap section quote" id="quote">
-      <h2>견적 문의</h2>
-      <form id="buy-quote-form" class="buy-quote-form">
-        <p>문의 유형과 제품 정보를 입력한 뒤, 복사한 내용을 카카오톡 문의창에 붙여넣으세요.</p>
-        <div class="buy-quote-fields">
-          <label>문의 유형
-            <select id="buy-quote-service" required>
-              <option value="">선택하세요</option>
-              <option>출장수리</option>
-              <option>출장판매</option>
-              <option selected>출장매입</option>
-            </select>
-          </label>
-          <label>품목
-            <select id="buy-quote-item" required>
-              <option value="">선택하세요</option>
-              <option>데스크톱</option>
-              <option>노트북</option>
-              <option>PC 부품</option>
-              <option>기타·여러 품목</option>
-            </select>
-          </label>
-          <label>모델명 또는 원하는 사양 <input id="buy-quote-model" type="text" maxlength="120" placeholder="예: 갤럭시북 NT950 또는 사무용 PC" required></label>
-          <label>수량 <input id="buy-quote-count" type="number" min="1" step="1" value="1" required></label>
-          <label>제품 상태 (선택)
-            <select id="buy-quote-condition">
-              <option value="">해당하는 경우 선택하세요</option>
-              <option>정상 작동</option>
-              <option>일부 이상 있음</option>
-              <option>작동하지 않음</option>
-              <option>확인하지 못함</option>
-            </select>
-          </label>
-          <label>출장 희망 지역 (선택) <input id="buy-quote-area" type="text" maxlength="80" placeholder="예: 대전 유성구 봉명동"></label>
-          <label class="buy-quote-wide">추가 설명 (선택) <textarea id="buy-quote-extra" rows="2" maxlength="500" placeholder="예: 전원이 안 켜짐, 희망 예산, 충전기 없음"></textarea></label>
+    <div class="band">
+      <section class="wrap section" id="faq">
+        <h2>매입 전 자주 묻는 질문</h2>
+        <div class="buy-faq">
+          <details>
+            <summary>충전기가 없는 노트북도 매입하나요?</summary>
+            <p>제조사와 모델명, 충전기 유무, 전원이 켜지는지 알려주세요. 제품 상태를 확인한 뒤 매입 가능 여부를 안내해 드립니다.</p>
+          </details>
+          <details>
+            <summary>그래픽카드만 따로 팔 수 있나요?</summary>
+            <p>그래픽카드 단품도 견적 문의를 받습니다. 정확한 모델명과 수량, 작동 여부를 알려주세요.</p>
+          </details>
+          <details>
+            <summary>사무실 컴퓨터 여러 대도 출장 매입하나요?</summary>
+            <p>본체 수량, 주요 사양, 작동 상태와 사무실이 있는 구·동을 알려주세요. 제품 정보와 위치를 확인한 뒤 출장 가능 여부와 일정을 안내해 드립니다.</p>
+          </details>
         </div>
-        <button class="button" id="buy-quote-copy" type="button">견적 문의 내용 복사</button>
-        <p id="buy-quote-status" role="status"></p>
-        <label id="buy-quote-preview" hidden>복사할 문의 내용 <textarea id="buy-quote-message" rows="7" readonly></textarea></label>
-      </form>
-      <div class="quote-buttons">
-        <a class="button" href="tel:01067064733" data-contact-event="phone_click">전화 문의</a>
-        <a class="button kakao-button" href="https://open.kakao.com/o/sfuH9J0i" data-contact-event="kakao_click">카카오톡 문의</a>
-      </div>
+      </section>
+    </div>
+    <section class="wrap section" id="process">
+      <h2>출장 매입 절차</h2>
+      <ol class="steps">
+        <li class="item-card"><h3>제품 정보 전달</h3><p>품목, 모델명, 수량과 작동 상태를 알려주세요. 필요하면 제품 사진을 준비해 주세요.</p></li>
+        <li class="item-card laptop-card"><h3>견적과 방문 일정 확인</h3><p>매입 가능 여부와 예상 금액을 확인하고 방문 일정을 잡습니다.</p></li>
+        <li class="item-card parts-card"><h3>방문 후 거래</h3><p>방문 현장에서 제품 상태를 확인한 뒤 최종 금액과 지급 방법·시점을 합의합니다.</p></li>
+      </ol>
     </section>
+    <div class="band">
+      <section class="wrap section quote" id="quote">
+        <h2>견적 문의</h2>
+        <form id="buy-quote-form" class="buy-quote-form">
+          <p>문의 유형과 제품 정보를 입력한 뒤, 복사한 내용을 카카오톡 문의창에 붙여넣으세요.</p>
+          <div class="buy-quote-fields">
+            <label>문의 유형
+              <select id="buy-quote-service" required>
+                <option value="">선택하세요</option>
+                <option>출장수리</option>
+                <option>출장판매</option>
+                <option selected>출장매입</option>
+              </select>
+            </label>
+            <label>품목
+              <select id="buy-quote-item" required>
+                <option value="">선택하세요</option>
+                <option>데스크톱</option>
+                <option>노트북</option>
+                <option>PC 부품</option>
+                <option>기타·여러 품목</option>
+              </select>
+            </label>
+            <label>모델명 또는 원하는 사양 <input id="buy-quote-model" type="text" maxlength="120" placeholder="예: 갤럭시북 NT950 또는 사무용 PC" required></label>
+            <label>수량 <input id="buy-quote-count" type="number" min="1" step="1" value="1" required></label>
+            <label>제품 상태 (선택)
+              <select id="buy-quote-condition">
+                <option value="">해당하는 경우 선택하세요</option>
+                <option>정상 작동</option>
+                <option>일부 이상 있음</option>
+                <option>작동하지 않음</option>
+                <option>확인하지 못함</option>
+              </select>
+            </label>
+            <label>출장 희망 지역 (선택) <input id="buy-quote-area" type="text" maxlength="80" placeholder="예: 대전 유성구 봉명동"></label>
+            <label class="buy-quote-wide">추가 설명 (선택) <textarea id="buy-quote-extra" rows="2" maxlength="500" placeholder="예: 전원이 안 켜짐, 희망 예산, 충전기 없음"></textarea></label>
+          </div>
+          <button class="button" id="buy-quote-copy" type="button">견적 문의 내용 복사</button>
+          <p id="buy-quote-status" role="status"></p>
+          <label id="buy-quote-preview" hidden>복사할 문의 내용 <textarea id="buy-quote-message" rows="7" readonly></textarea></label>
+        </form>
+        <div class="quote-buttons">
+          <a class="button" href="tel:01067064733" data-contact-event="phone_click">전화 문의</a>
+          <a class="button kakao-button" href="https://open.kakao.com/o/sfuH9J0i" data-contact-event="kakao_click">카카오톡 문의</a>
+        </div>
+      </section>
+    </div>
   </main>
   <footer class="buy-brand-region"><div class="wrap bar"><a class="brand" href="index.html"><img class="longpc-logo" src="https://www.longpc.co.kr/longpc-logo-header.png" alt="LONGPC" draggable="false"><span class="longpc-logo-fallback" hidden>LONGPC</span></a></div></footer>
   <aside class="quick-contact" aria-label="빠른 문의">
