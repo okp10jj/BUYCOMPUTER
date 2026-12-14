@@ -98,6 +98,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     header.buy-brand-region .longpc-menu a:hover { background: #eaf2fc; }
     header.buy-brand-region .longpc-menu a[aria-current="page"] { background: #173b68; color: #fff; }
     header.buy-brand-region .longpc-menu a:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+    header.buy-brand-region .longpc-nav-row { display: flex; align-items: stretch; gap: clamp(.3rem, 2vw, .65rem); width: min(calc(100% - 1.5rem), 43rem); margin: 0 auto .75rem; }
+    header.buy-brand-region .longpc-nav-row .longpc-menu { flex: 1 1 auto; width: auto; min-width: 0; margin: 0; }
+    header.buy-brand-region .longpc-remote-button { display: grid; place-items: center; flex: 0 0 auto; box-sizing: border-box; min-height: 44px; padding: .35rem clamp(.45rem, 2vw, 1rem); border-radius: .65rem; background: #08645e; color: #fff; font-size: clamp(.8rem, 3vw, .95rem); font-weight: 750; text-decoration: none; white-space: nowrap; }
+    header.buy-brand-region .longpc-remote-button:hover { background: #064e49; }
+    header.buy-brand-region .longpc-remote-button:focus-visible { outline: 2px solid #08645e; outline-offset: 2px; }
   </style>
 </head>
 <body>
@@ -110,12 +115,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="wrap bar">
       <a class="brand" href="index.html"><img class="longpc-logo" src="https://www.longpc.co.kr/longpc-logo-header.png" alt="LONGPC" draggable="false"><span class="longpc-logo-fallback" hidden>LONGPC</span></a>
     </div>
-    <nav class="longpc-menu" aria-label="주 메뉴">
-      <a href="index.html">홈</a>
-      <a href="repair.html">출장수리</a>
-      <a href="sales.html" aria-current="page">출장판매</a>
-      <a href="purchase.html">출장매입</a>
-    </nav>
+    <div class="longpc-nav-row">
+      <nav class="longpc-menu" aria-label="주 메뉴">
+        <a href="index.html">홈</a>
+        <a href="repair.html">출장수리</a>
+        <a href="sales.html" aria-current="page">출장판매</a>
+        <a href="purchase.html">출장매입</a>
+      </nav>
+      <a class="longpc-remote-button" href="https://757.co.kr/LongPC" target="_blank" rel="noopener">원격제어</a>
+    </div>
   </header>
   <main id="main">
     <section class="hero sales-hero">
