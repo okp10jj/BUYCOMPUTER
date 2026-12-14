@@ -77,14 +77,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     @media (max-width: 42rem) { #services .service-grid { grid-template-columns: minmax(0, 1fr); } }
   </style>
   <style>
-    #main .longpc-main-hero,
     #main .longpc-main-hero::before,
     #main .longpc-main-hero::after,
-    #main .longpc-main-hero *:not(.longpc-selected-background),
+    #main .longpc-main-hero *,
     #main .longpc-main-hero *::before,
     #main .longpc-main-hero *::after { background-image: none !important; }
     #main .hero .hero-layout { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; gap: clamp(1rem, 4vw, 2.75rem); }
-    #main .longpc-main-hero .longpc-selected-background { width: 100%; aspect-ratio: 3 / 2; background: url("longpc-services-hero.jpg") center / contain no-repeat; border-radius: 1rem; }
+    #main .longpc-main-hero {
+      background: linear-gradient(90deg, rgba(10, 22, 38, .9), rgba(10, 22, 38, .65) 56%, rgba(10, 22, 38, .24)), url("longpc-services-hero.jpg") center / cover no-repeat !important;
+      color: #fff;
+    }
+    #main .longpc-main-hero .hero-layout { min-height: clamp(24rem, 48vw, 39rem); align-content: center; padding-block: 3rem; box-sizing: border-box; }
+    #main .longpc-main-hero .hero-layout > div { max-width: 42rem; }
+    #main .longpc-main-hero :is(.eyebrow, h1, .hero-copy) { color: #fff; }
+    @media (max-width: 40rem) {
+      #main .longpc-main-hero { background-image: linear-gradient(rgba(10, 22, 38, .66), rgba(10, 22, 38, .8)), url("longpc-services-hero.jpg") !important; }
+    }
   </style>
   <style>
     #services .service-card { overflow: hidden; }
@@ -113,7 +121,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h1>컴퓨터 출장수리·출장판매·출장매입</h1>
           <p class="hero-copy">LONGPC에서 컴퓨터 출장수리, 중고 PC·노트북·부품 판매와 매입을 문의하세요.</p>
         </div>
-        <div class="longpc-selected-background" role="img" aria-label="컴퓨터 출장수리, 중고 PC 판매와 매입 검수 작업 공간"></div>
       </div>
     </section>
     <div class="band">
