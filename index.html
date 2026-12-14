@@ -80,13 +80,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     #main .longpc-main-hero,
     #main .longpc-main-hero::before,
     #main .longpc-main-hero::after,
-    #main .longpc-main-hero *,
+    #main .longpc-main-hero *:not(.longpc-selected-background),
     #main .longpc-main-hero *::before,
     #main .longpc-main-hero *::after { background-image: none !important; }
     #main .hero .hero-layout { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; gap: clamp(1rem, 4vw, 2.75rem); }
-    .longpc-services-photo { margin: 0; }
-    .longpc-services-photo img { display: block; width: 100%; height: auto; border-radius: 1rem; }
-    .longpc-services-photo figcaption { margin-top: .35rem; font-size: .8rem; }
+    #main .longpc-main-hero .longpc-selected-background { width: 100%; aspect-ratio: 3 / 2; background: url("longpc-services-hero.jpg") center / contain no-repeat; border-radius: 1rem; }
   </style>
   <style>
     #services .service-card { overflow: hidden; }
@@ -115,10 +113,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h1>컴퓨터 출장수리·출장판매·출장매입</h1>
           <p class="hero-copy">LONGPC에서 컴퓨터 출장수리, 중고 PC·노트북·부품 판매와 매입을 문의하세요.</p>
         </div>
-        <figure class="longpc-services-photo">
-          <img src="longpc-services-hero.jpg" width="1440" height="960" fetchpriority="high" alt="데스크톱을 수리하고, 판매용 PC와 노트북을 진열하고, 매입할 중고 기기를 검수하는 작업 공간" draggable="false">
-          <figcaption>출장수리·판매·매입 예시 이미지</figcaption>
-        </figure>
+        <div class="longpc-selected-background" role="img" aria-label="컴퓨터 출장수리, 중고 PC 판매와 매입 검수 작업 공간"></div>
       </div>
     </section>
     <div class="band">
