@@ -88,8 +88,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       color: #fff;
     }
     #main .longpc-main-hero .hero-layout { min-height: clamp(24rem, 48vw, 39rem); align-content: center; padding-block: 3rem; box-sizing: border-box; }
-    #main .longpc-main-hero .hero-layout > div { max-width: 42rem; }
+    #main .longpc-main-hero .hero-layout > div { width: 100%; max-width: 48rem; justify-self: center; text-align: center; }
     #main .longpc-main-hero :is(.eyebrow, h1, .hero-copy) { color: #fff; }
+    #main .longpc-main-hero .eyebrow { font-size: clamp(1.15rem, 3.3vw, 1.8rem); font-weight: 750; line-height: 1.25; margin: 0 0 .45rem; }
+    #main .longpc-main-hero h1 { font-size: clamp(.8rem, 4.6vw, 2.55rem); line-height: 1.15; letter-spacing: -.045em; white-space: nowrap; margin: 0 0 .65rem; }
     @media (max-width: 40rem) {
       #main .longpc-main-hero { background-image: linear-gradient(rgba(10, 22, 38, .66), rgba(10, 22, 38, .8)), url("longpc-services-hero.jpg") !important; }
     }
@@ -100,6 +102,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     #services .service-card--repair { --service-photo: url("service-repair.jpg"); }
     #services .service-card--sales { --service-photo: url("service-sales.jpg"); }
     #services .service-card--purchase { --service-photo: url("service-purchase.jpg"); }
+  </style>
+  <style>
+    #quote .quote-contact-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; max-width: 42rem; margin: 1.35rem auto 0; }
+    #quote .quote-contact-card { display: flex; align-items: center; justify-content: space-between; gap: .8rem; box-sizing: border-box; width: 100%; min-height: 80px; min-width: 0; padding: .9rem 1rem; border-radius: .85rem; color: #fff; background: #173b68; border: 1px solid #173b68; text-align: left; text-decoration: none; box-shadow: 0 4px 12px #14273e20; white-space: normal; }
+    #quote .quote-contact-kakao { background: #fee500; border-color: #e3cc00; color: #292300; }
+    #quote .quote-contact-copy { display: grid; gap: .25rem; }
+    #quote .quote-contact-copy strong { font-size: 1.13rem; line-height: 1.25; }
+    #quote .quote-contact-copy small { font-size: .88rem; font-weight: 500; line-height: 1.35; }
+    #quote .quote-contact-arrow { display: grid; place-items: center; flex: 0 0 2rem; height: 2rem; border: 1px solid currentColor; border-radius: 50%; }
+    #quote .quote-contact-card:hover strong { text-decoration: underline; }
+    #quote .quote-contact-card:focus-visible { outline: 3px solid #3269ad; outline-offset: 3px; }
+    @media (max-width: 34rem) { #quote .quote-contact-cards { grid-template-columns: minmax(0, 1fr); } }
   </style>
 </head>
 <body>
@@ -194,9 +208,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p id="buy-quote-status" role="status"></p>
           <label id="buy-quote-preview" hidden>복사할 문의 내용 <textarea id="buy-quote-message" rows="7" readonly></textarea></label>
         </form>
-        <div class="quote-buttons">
-          <a class="button" href="tel:01067064733" data-contact-event="phone_click">전화 문의</a>
-          <a class="button kakao-button" href="https://open.kakao.com/o/sfuH9J0i" data-contact-event="kakao_click">카카오톡 문의</a>
+        <div class="quote-buttons quote-contact-cards">
+          <a class="button quote-contact-card" href="tel:01067064733" data-contact-event="phone_click"><span class="quote-contact-copy"><strong>전화 문의</strong><small>010-6706-4733</small></span><span class="quote-contact-arrow" aria-hidden="true">↗</span></a>
+          <a class="button kakao-button quote-contact-card quote-contact-kakao" href="https://open.kakao.com/o/sfuH9J0i" data-contact-event="kakao_click"><span class="quote-contact-copy"><strong>카카오톡 문의</strong><small>복사한 견적 내용을 보내세요</small></span><span class="quote-contact-arrow" aria-hidden="true">↗</span></a>
         </div>
       </section>
     </div>
