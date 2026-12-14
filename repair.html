@@ -77,6 +77,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     #quote .quote-contact-card:focus-visible { outline: 3px solid #3269ad; outline-offset: 3px; }
     @media (max-width: 34rem) { #quote .quote-contact-cards { grid-template-columns: minmax(0, 1fr); } }
   </style>
+  <style>
+    #main .repair-hero { background: linear-gradient(90deg, rgba(8, 19, 32, .91), rgba(8, 19, 32, .65) 55%, rgba(8, 19, 32, .2)), url("longpc-repair-hero.jpg") center / cover no-repeat !important; }
+    #main .repair-hero::before, #main .repair-hero::after, #main .repair-hero *, #main .repair-hero *::before, #main .repair-hero *::after { background-image: none !important; }
+    #main .repair-hero .hero-layout { display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; min-height: clamp(21rem, 43vw, 34rem); box-sizing: border-box; padding-block: 2.5rem; }
+    #main .repair-hero .hero-layout > div { width: 100%; max-width: 42rem; justify-self: center; text-align: center; }
+    #main .repair-hero :is(.eyebrow, h1, .hero-copy) { color: #fff; }
+    @media (max-width: 40rem) {
+      #main .repair-hero { background-image: linear-gradient(rgba(8, 19, 32, .68), rgba(8, 19, 32, .78)), url("longpc-repair-hero.jpg") !important; background-position: 64% center !important; }
+    }
+  </style>
+  <style>
+    #main .repair-prep-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; padding: 0; list-style: none; }
+    #main .repair-prep-card { margin: 0; padding: 1.15rem; color: #182c42; background: #fff; border: 1px solid #cbd5e1; border-top: 4px solid #3269ad; border-radius: .75rem; box-shadow: 0 4px 12px #14273e12; }
+    #main .repair-prep-card h3 { margin: 0 0 .4rem; font-size: 1.16rem; line-height: 1.3; color: #173b68; }
+    #main .repair-prep-card p { margin: 0; line-height: 1.65; }
+    @media (max-width: 42rem) { #main .repair-prep-cards { grid-template-columns: minmax(0, 1fr); } }
+  </style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -90,21 +107,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </header>
   <main id="main">
-    <section class="hero">
+    <section class="hero repair-hero">
       <div class="wrap hero-layout"><div>
-        <p class="eyebrow">LONGPC</p>
         <h1>대전 컴퓨터 출장수리</h1>
         <p class="hero-copy">컴퓨터 전원이 켜지지 않거나 화면이 나오지 않나요? 모델명과 증상을 알려주시면 방문 가능 여부와 일정을 확인해 드립니다.</p>
-        <a class="button" href="#quote">출장수리 문의</a>
       </div></div>
     </section>
     <div class="band">
       <section class="wrap section">
         <h2>문의 전에 준비할 정보</h2>
-        <ul>
-          <li>제품 모델명과 증상이 시작된 시점</li>
-          <li>전원·화면 상태와 오류 메시지</li>
-          <li>방문이 필요한 구·동</li>
+        <ul class="repair-prep-cards" role="list">
+          <li class="repair-prep-card"><h3>제품 정보</h3><p>제품 모델명과 증상이 시작된 시점</p></li>
+          <li class="repair-prep-card"><h3>고장 증상</h3><p>전원·화면 상태와 오류 메시지</p></li>
+          <li class="repair-prep-card"><h3>출장 지역</h3><p>방문이 필요한 구·동</p></li>
         </ul>
         <nav aria-label="다른 서비스"><a href="index.html">홈</a> · <a href="purchase.html">출장매입</a> · <a href="sales.html">출장판매</a></nav>
       </section>

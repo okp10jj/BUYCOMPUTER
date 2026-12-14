@@ -77,6 +77,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     #quote .quote-contact-card:focus-visible { outline: 3px solid #3269ad; outline-offset: 3px; }
     @media (max-width: 34rem) { #quote .quote-contact-cards { grid-template-columns: minmax(0, 1fr); } }
   </style>
+  <style>
+    #main .sales-hero { background: linear-gradient(rgba(8, 19, 32, .57), rgba(8, 19, 32, .72)), url("longpc-sales-hero.jpg") center / cover no-repeat !important; }
+    #main .sales-hero::before, #main .sales-hero::after, #main .sales-hero *, #main .sales-hero *::before, #main .sales-hero *::after { background-image: none !important; }
+    #main .sales-hero .hero-layout { display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; min-height: clamp(21rem, 43vw, 34rem); box-sizing: border-box; padding-block: 2.5rem; }
+    #main .sales-hero :is(h1, .hero-copy) { color: #fff; }
+    #main .sales-hero .hero-layout > div { width: 100%; max-width: 42rem; margin-inline: auto; justify-self: center; text-align: center; }
+  </style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -90,12 +97,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </header>
   <main id="main">
-    <section class="hero">
+    <section class="hero sales-hero">
       <div class="wrap hero-layout"><div>
-        <p class="eyebrow">LONGPC</p>
         <h1>대전 중고컴퓨터 출장판매</h1>
         <p class="hero-copy">중고 PC, 노트북, 부품을 찾으시면 용도와 희망 사양을 알려주세요. 현재 재고와 가격, 요청하신 지역의 방문 가능 여부를 확인해 드립니다.</p>
-        <a class="button" href="#quote">출장판매 문의</a>
       </div></div>
     </section>
     <div class="band">
